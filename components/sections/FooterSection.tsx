@@ -21,8 +21,8 @@ interface FooterSectionProps {
 
 export default function FooterSection({ theme }: FooterSectionProps) {
   return (
-    <section className="relative w-full flex flex-col items-center">
-      <div className="absolute top-0 left-0 w-full h-full z-0">
+    <section className="relative w-full overflow-hidden flex flex-col items-center">
+      <div className="absolute inset-0 z-0">
         <GradientWaves
           horizonColor="#344f5a"
           waveColor="#132517"
@@ -35,7 +35,7 @@ export default function FooterSection({ theme }: FooterSectionProps) {
           turbulence={26.5}
           tilt={1.11}
           zoom={1}
-          height={5.5}
+          height={10.5}
           fogDepth={15}
           detail="high"
           brightness={1}
@@ -46,7 +46,7 @@ export default function FooterSection({ theme }: FooterSectionProps) {
           grainIntensity={0.05}
         />
       </div>
-      <div className="w-full relative max-w-[1536px] flex flex-col gap-2 justify-between items-center p-6">
+      <div className="w-full relative z-10 max-w-[1536px] flex flex-col gap-2 justify-between items-center p-6">
         <div className="w-full flex flex-col items-center gap-5 md:gap-10 py-15 pb-40">
           <div className=" w-full flex justify-between items-center px-2 max-w-[550px] md:max-w-[750px] lg:max-w-[950px]">
             {theme === "dark" ? (
@@ -185,7 +185,6 @@ export default function FooterSection({ theme }: FooterSectionProps) {
                     src={shape4_light}
                     alt="shape4_light"
                     className="hover:scale-125 transition-all duration-300"
-                    width={100}
                   />
                 </SpinWord>
               </AnimatedContent>

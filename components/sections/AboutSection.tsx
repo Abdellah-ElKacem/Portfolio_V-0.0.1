@@ -49,8 +49,8 @@ export default function AboutSection() {
               blurStrength={10}
             >
               My name is Abdellah EL KACEM, and I&apos;m passionate about
-              crafting digital experiences that people love to use. With over 5
-              years of design experience and 1 year of front-end development
+              crafting digital experiences that people love to use. With over +5
+              years of design experience and 2 year of front-end development
               experience, I work at the intersection of UI/UX design, graphic
               design, and front-end development, turning concepts into
               interactive, meaningful, and visually refined interfaces. I am
@@ -114,7 +114,19 @@ export default function AboutSection() {
                       o
                     </span>
                   </span>{" "}
-                  a designer <br /> based in El Jadida
+                  a designer <br /> based in El Jadida. <br /> Currently
+                  interning at{" "}
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://cid.co.ma"
+                    data-cursor="View Site"
+                    className="font-ankish"
+                  >
+                    @CIDRA HQ
+                  </a>{" "}
+                  <br />
+                  as a UI/UX Designer
                 </p>
               </div>
             </AnimatedContent>

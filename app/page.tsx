@@ -110,7 +110,7 @@ export default function LandingPage() {
         navHidden={navHidden}
       />
 
-      <section className="flex flex-col items-center w-full gap-4">
+      <section className="flex flex-col items-center h-full w-full">
         <HeroSection theme={theme} />
         <AboutSection />
         <SkillsSection />

@@ -74,31 +74,36 @@ const listSkill: SkillItem[] = [
     },
     {
         id: 14,
-        title: "DOCKER",
-        icon: "/docker.svg",
-    },
-    {
-        id: 15,
         title: "GITHUB",
         icon: "/github.svg",
     },
     {
+        id: 15,
+        title: "DOCKER",
+        icon: "/docker.svg",
+    },
+    {
         id: 16,
+        title: "KUBERNETES",
+        icon: "/k.svg",
+    },
+    {
+        id: 17,
         title: "C",
         icon: "/c.svg",
     },
     {
-        id: 17,
+        id: 18,
         title: "C++",
         icon: "/cplus.svg",
     },
     {
-        id: 18,
+        id: 19,
         title: "PHOTOSHOP",
         icon: "/ps.svg",
     },
     {
-        id: 19,
+        id: 20,
         title: "ILLUSTRATOR",
         icon: "/ai.svg",
     },

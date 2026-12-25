@@ -59,6 +59,8 @@ export default function CustomCursor() {
     const dot = dotRef.current;
     const ring = ringRef.current;
 
+    gsap.set([dot, ring], { xPercent: -50, yPercent: -50 });
+
     // High performance GSAP quickTo interpolators
     const ringXTo = gsap.quickTo(ring, "x", {
       duration: 0.32,
@@ -111,9 +113,15 @@ export default function CustomCursor() {
           badgeRef.current = cursorBadge;
           setBadgeText(cursorBadge);
 
+          const ringSize = cursorBadge
+            ? cursorBadge.length > 5
+              ? 88
+              : 72
+            : 54;
+
           gsap.to(ring, {
-            width: cursorBadge ? 72 : 54,
-            height: cursorBadge ? 72 : 54,
+            width: ringSize,
+            height: ringSize,
             duration: 0.3,
             ease: "back.out(1.8)",
           });
@@ -204,7 +212,7 @@ export default function CustomCursor() {
       {/* Outer Spring Follower Ring */}
       <div
         ref={ringRef}
-        className="fixed -top-4 -left-4 w-8 h-8 rounded-full pointer-events-none flex items-center justify-center transition-colors duration-300 will-change-transform"
+        className="fixed top-0 left-0 w-8 h-8 rounded-full pointer-events-none flex items-center justify-center transition-colors duration-300 will-change-transform"
         style={{
           opacity: 0,
           border: badgeText
@@ -233,7 +241,7 @@ export default function CustomCursor() {
         {badgeText && (
           <span
             ref={textRef}
-            className="text-[11px] uppercase font-bold tracking-wider select-none animate-in fade-in duration-200"
+            className="text-[11px] uppercase font-bold tracking-wider select-none animate-in fade-in duration-200 text-center leading-tight px-2"
             style={{
               color: "var(--foreground)",
             }}
@@ -246,7 +254,7 @@ export default function CustomCursor() {
       {/* Inner Precision Dot */}
       <div
         ref={dotRef}
-        className="fixed -top-1 -left-1 w-2 h-2 rounded-full pointer-events-none transition-colors duration-300 will-change-transform"
+        className="fixed top-0 left-0 w-2 h-2 rounded-full pointer-events-none transition-colors duration-300 will-change-transform"
         style={{
           opacity: 0,
           backgroundColor: isDark ? "#93a2a3" : "#274546",
